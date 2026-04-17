@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+
+# Data and Cache files
+history.json
+PyWhatKit_DB.txt
+uploads/
+/scratch/
